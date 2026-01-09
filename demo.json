@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Mobile Phone",
+    "price": 12000,
+    "image": "https://kishan80090.github.io/jsondata/pictures/men1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Laptop",
+    "price": 45000,
+    "image": "https://kishan80090.github.io/jsondata/pictures/men2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Headphones",
+    "price": 2000,
+    "image": "https://kishan80090.github.io/jsondata/pictures/men3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Smart Watch",
+    "price": 3000,
+    "image": "https://kishan80090.github.io/jsondata/pictures/men4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Bluetooth Speaker",
+    "price": 2500,
+    "image": "https://kishan80090.github.io/jsondata/pictures/men5.jpg"
+  }
+]
